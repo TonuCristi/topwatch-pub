@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  /* ----- Colors ----- */
+  --color-primary: oklch(14.1% 0.005 285.823);
+  --color-primary-hover: oklch(27.4% 0.006 286.033);
+  --color-secondary: #ffd700;
+  --color-secondary-hover: #e6c200;
+  --color-background: oklch(98.5% 0 0);
+  --color-white: oklch(98.5% 0 0);
+  --color-white-hover: oklch(87.1% 0.006 286.286);
+  --color-error: oklch(63.7% 0.237 25.331);
+  --color-success: oklch(62.7% 0.194 149.214);
+
+  /* ----- Breakpoints ----- */
+  --breakpoint-xxxs: 20rem;
+  --breakpoint-home-section: 23rem;
+  --breakpoint-xxs: 25rem;
+  --breakpoint-xs: 30rem;
+}
+
+body {
+  @apply text-sm bg-white text-primary overflow-x-hidden;
+}
+
+.bg-section-gradient {
+  background: linear-gradient(
+    90deg,
+    hsla(0, 0%, 0%, 1) 0%,
+    hsla(210, 77%, 15%, 1) 100%
+  );
+}
+
+.text-gradient {
+  background: linear-gradient(
+    90deg,
+    hsla(0, 0%, 0%, 1) 0%,
+    hsla(210, 77%, 15%, 1) 100%
+  );
+
+  -webkit-background-clip: text; /* Chrome, Safari */
+  -webkit-text-fill-color: transparent;
+
+  background-clip: text; /* Firefox */
+  color: transparent;
+}
+
+@utility scrollbar {
+  &::-webkit-scrollbar {
+    @apply w-2;
+  }
+
+  &::-webkit-scrollbar-track {
+    @apply bg-zinc-300 rounded-full;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    @apply bg-primary rounded-full;
+  }
+}
+
+input {
+  @apply text-base;
+}
